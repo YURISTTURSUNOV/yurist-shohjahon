@@ -322,3 +322,4 @@ html[lang=ru] .hero h1{font-size:clamp(44px,7.4vw,108px)}
 .stack>.svc:nth-child(3){--i:2}
 .stack>.svc:nth-child(4){--i:3}
 .stack>.svc:nth-child(5){--i:4}
+.stack>.svc:nth-child(6){--i:5}
