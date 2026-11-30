@@ -70,7 +70,7 @@ nav.menu a:hover{color:var(--paper)}
 .paper{position:relative;background:#f1ebd9;color:#14203a;border-radius:6px;padding:30px 28px 34px;box-shadow:0 30px 60px -20px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.05);transform:rotate(-2deg);transform-style:preserve-3d}
 .paper .doc-t{font-family:var(--display);font-size:38px;letter-spacing:.06em;text-align:center;line-height:1}
 .paper .doc-s{text-align:center;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#14203acc;margin:6px 0 22px}
-.paper .row{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#14203a99;margin:14px 0 6px}
+.paper .row{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#14203ac2;margin:14px 0 6px}
 .ln{display:block;height:8px;border-radius:4px;background:#14203a24;margin:9px 0}
 .ln.a{width:100%}.ln.b{width:92%}.ln.c{width:78%}.ln.d{width:96%}.ln.e{width:54%}
 .stamp{position:absolute;right:-14px;bottom:26px;border:3px solid var(--ink);color:var(--ink);border-radius:8px;padding:8px 14px;font:600 13px/1.1 var(--body);letter-spacing:.14em;text-transform:uppercase;transform:rotate(-12deg);background:rgba(241,235,217,.92);text-align:center}
