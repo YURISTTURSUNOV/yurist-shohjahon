@@ -30,6 +30,9 @@
 <body>
 <a class="skip" href="#asosiy">Перейти к основному содержимому</a>
 <div id="progress" aria-hidden="true"></div>
+<div class="aurora" aria-hidden="true"><i class="blob b1"></i><i class="blob b2"></i><i class="blob b3"></i><i class="blob b4"></i></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="ring" id="ring" aria-hidden="true"></div>
 
 <header class="top">
   <div class="wrap">
@@ -43,28 +46,30 @@
       <a href="#tartib">Порядок</a>
       <a href="#savollar">Вопросы</a>
     </nav>
-    <div class="lang" role="group" aria-label="Til / Язык / Language"><a href="../" hreflang="uz" lang="uz" aria-label="O'zbekcha">Uz</a><a href="./" hreflang="ru" lang="ru" aria-label="Русский" aria-current="true">Ru</a><a href="../en/" hreflang="en" lang="en" aria-label="English">En</a></div>
-    <a class="btn gold" href="https://t.me/yuristtshmu" rel="noopener noreferrer"><span><span class="hide-s">Написать в </span>Telegram</span></a>
+    <div class="lang" role="group" aria-label="Til / Язык / Language"><a href="../" hreflang="uz" lang="uz" aria-label="O'zbekcha">UZ</a><a href="./" hreflang="ru" lang="ru" aria-label="Русский" aria-current="true">RU</a><a href="../en/" hreflang="en" lang="en" aria-label="English">EN</a></div>
+    <a class="btn gold" href="https://t.me/yuristtshmu" data-mag rel="noopener noreferrer"><span><span class="hide-s">Написать в </span>Telegram</span></a>
   </div>
 </header>
 
 <main id="asosiy">
 <section class="hero" aria-labelledby="h1">
+  <div class="glow" id="glow" aria-hidden="true"></div>
   <div class="wrap">
     <div class="hero-grid">
       <div>
+        <p class="eyebrow">Yurist Shohjahon · юридические документы</p>
         <h1 id="h1"><span class="w"><span>Закон</span></span> <span class="w"><span>простым</span></span> <span class="w"><span>языком.</span></span> <span class="w"><span>Документ</span></span> <span class="w"><span><em>готов.</em></span></span></h1>
         <p class="lead">Меня зовут Shohjahon, я юрист. По вопросам <b>алиментов, развода, БПИ и заработной платы</b> готовлю проекты заявлений, жалоб и исковых заявлений. Краткая консультация в текстовом виде бесплатна.</p>
         <div class="cta">
-          <a class="btn gold" href="https://t.me/yuristtshmu" rel="noopener noreferrer">Описать проблему</a>
-          <a class="btn ghost" href="#narx">Рассчитать стоимость</a>
+          <a class="btn gold" href="https://t.me/yuristtshmu" data-mag rel="noopener noreferrer">Описать проблему</a>
+          <a class="btn ghost" href="#narx" data-mag>Рассчитать стоимость</a>
         </div>
       </div>
       <div class="paper-wrap" id="paperWrap">
         <div class="fchip c1" aria-hidden="true"><i></i>Краткая консультация – бесплатно</div>
         <div class="fchip c2" aria-hidden="true"><i></i>Срочно – 24 часа</div>
         <div class="paper" id="paper" role="img" aria-label="Образец заявления: заголовок, поля и печать «Проект готов»">
-          <div class="doc-t">Заявление</div>
+          <div class="doc-t">ЗАЯВЛЕНИЕ</div>
           <div class="doc-s">проект документа</div>
           <div class="row">Кому</div><span class="ln a"></span><span class="ln e"></span>
           <div class="row">От кого</div><span class="ln b"></span>
@@ -82,7 +87,7 @@
   </div>
 
   <div class="marquee" aria-hidden="true">
-    <div class="marquee-track">
+    <div class="marquee-track" id="mtrack">
       <div class="mgroup"><span>Алименты</span><i></i><span>Развод</span><i></i><span>Наследство</span><i></i><span>Махр</span><i></i><span>БПИ</span><i></i><span>Пособия</span><i></i><span>Зарплата</span><i></i><span>Договор</span><i></i></div>
       <div class="mgroup"><span>Алименты</span><i></i><span>Развод</span><i></i><span>Наследство</span><i></i><span>Махр</span><i></i><span>БПИ</span><i></i><span>Пособия</span><i></i><span>Зарплата</span><i></i><span>Договор</span><i></i></div>
     </div>
@@ -146,7 +151,7 @@
   <div class="wrap">
     <div class="art-h"><span class="mod">Статья 3</span><h2 id="h-t">Как мы работаем</h2></div>
     <p class="art-p">Четыре шага. Всё в Telegram.</p>
-    <div class="hl-row"><div class="steps-wrap" id="steps">
+    <div class="steps-wrap" id="steps">
       <div class="track" aria-hidden="true"></div><div class="fill" id="fill" aria-hidden="true"></div>
       <ol class="steps">
       <li data-n="1"><h3>Опишите проблему текстом</h3><p>Опишите ситуацию кратко и письменно. Текст рассматривается быстрее, чем голосовое сообщение.</p></li>
@@ -155,7 +160,6 @@
       <li data-n="4"><h3>Получите проект документа</h3><p>Готовый проект вы проверяете сами и подаёте в соответствующий орган. Представительство в суде – работа адвоката, этим я не занимаюсь.</p></li>
       </ol>
     </div>
-      <div class="hl-fig" id="hl-fig" data-label="Ящик с документами: выдвигается при наведении курсора"></div></div>
   </div>
 </section>
 
@@ -180,7 +184,7 @@
     <div class="art-h"><span class="mod">Статья 5</span><h2 id="h-r">Отзывы клиентов</h2></div>
     <div class="rev">
       <p><b>Настоящие благодарственные сообщения клиентов</b> находятся в Instagram, в актуальном «OTZIV». Скриншоты взяты из переписки в Telegram.</p>
-      <a class="btn ghost" href="https://www.instagram.com/yurist.tursunov/" rel="noopener noreferrer">Смотреть в Instagram</a>
+      <a class="btn ghost" href="https://www.instagram.com/yurist.tursunov/" data-mag rel="noopener noreferrer">Смотреть в Instagram</a>
     </div>
   </div>
 </section>
@@ -189,7 +193,7 @@
   <div class="wrap"><div class="cbox">
     <h2 id="h-c"><span class="w"><span>Опишите</span></span> <span class="w"><span>проблему</span></span> <span class="w"><span><em>текстом.</em></span></span></h2>
     <div class="cta">
-      <a class="btn gold" href="https://t.me/yuristtshmu" rel="noopener noreferrer">Telegram: @yuristtshmu</a>
+      <a class="btn gold" href="https://t.me/yuristtshmu" data-mag rel="noopener noreferrer">Telegram: @yuristtshmu</a>
     </div>
     <div class="socials">
       <a href="https://www.instagram.com/yurist.tursunov/" rel="noopener noreferrer">Instagram @yurist.tursunov</a>
@@ -209,8 +213,5 @@
 <script src="../assets/gsap.min.js"></script>
 <script src="../assets/ScrollTrigger.min.js"></script>
 <script src="../assets/app.js"></script>
-<script src="../assets/fx.js" defer></script>
-<script src="../assets/hero3d.js" defer></script>
-<script type="module" src="../assets/hl-init.js"></script>
 </body>
 </html>
